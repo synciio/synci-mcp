@@ -1,4 +1,6 @@
 # Synci MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-synciio-synci-mcp-2a56d49e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-synciio-synci-mcp-2a56d49e)
+
 
 **Your connected finances, available to your AI assistant. Read-only.**
 
